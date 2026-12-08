@@ -1,0 +1,86 @@
+{
+  "id": "mama_biryani_run",
+  "title": "Mama Rani's Biryani Run",
+  "giverNpcId": "mama_rani",
+  "type": "Delivery",
+  "description": "Deliver 5 hot biryani boxes across Old Bazaar to 3 customers before they get cold. The last customer is a surprise.",
+  "hint": "Take the rickshaw. Watch for rival gang near Customer 2. Ram the market stalls if they block your lane!",
+  "prerequisites": [],
+  "minRelationshipLevel": 0,
+  "timeLimitSeconds": 240,
+  "failConditions": ["player_down", "rickshaw_wrecked"],
+  "difficulty": 1,
+  "repeatable": false,
+  "nextMissionId": "rao_disguise_contact",
+  "cutsceneBefore": "cut_mama_intro",
+  "cutsceneAfter": "cut_rao_reveal",
+  "objectives": [
+    { "description": "Take the rickshaw with 5 hot boxes", "type": "EnterVehicle", "targetId": "any", "count": 1, "isCheckpoint": true },
+    { "description": "Deliver 2 boxes to Customer 1", "type": "Deliver", "targetId": "box", "count": 2, "isCheckpoint": true },
+    { "description": "Deliver 2 boxes to Customer 2", "type": "Deliver", "targetId": "box", "count": 2, "isCheckpoint": true },
+    { "description": "Deliver the last box to the mysterious customer", "type": "Deliver", "targetId": "box", "count": 1, "isCheckpoint": true }
+  ],
+  "rewards": {
+    "lionCoins": 30,
+    "relationshipPoints": 30,
+    "relationshipNpcId": "mama_rani",
+    "unlockVehicleId": "car_46",
+    "unlockFastTravelId": "ft_bazaar",
+    "xp": 150,
+    "skillPoints": 1,
+    "unlockMissionId": "rao_disguise_contact"
+  },
+  "dialogue": {
+    "languageDefault": "en",
+    "lines": {
+      "en": [
+        { "speaker": "mama_rani", "text": "Sheru! My biryani boxes are ready but my biker ran away!" },
+        { "speaker": "mama_rani", "text": "Take the rickshaw — 5 boxes, 3 customers, 4 minutes. The rice must stay hot!" },
+        { "speaker": "mama_rani", "text": "And beta... those Black Panther boys have been sniffing around my stall. Careful." },
+        { "speaker": "sheru", "text": "Don't worry Mama Rani. Hot biryani, cold gangsters. Deal." }
+      ],
+      "hinglish": [
+        { "speaker": "mama_rani", "text": "Sheru! Biryani dabbe ready hain, par wala bhaag gaya!" },
+        { "speaker": "mama_rani", "text": "Rickshaw le ja — 5 dabbe, 3 customer, 4 minute. Chawal garam rehna chahiye!" },
+        { "speaker": "mama_rani", "text": "Aur beta... Black Panther ke ladke stall ke aas paas ghoom rahe hain. Sambhal ke." },
+        { "speaker": "sheru", "text": "Fikar mat karo Mama Rani. Garam biryani, thande gangster. Deal." }
+      ]
+    },
+    "more_en": "Rewards: 30 Lion Coins, Golden Rickshaw, Old Bazaar fast travel, +1 relationship with Mama Rani.",
+    "more_hinglish": "Inaam: 30 Lion Coins, Golden Rickshaw, Old Bazaar fast travel, Mama Rani ke saath +1 rishta."
+  },
+  "cutsceneScript": {
+    "cut_mama_intro": {
+      "durationSeconds": 6,
+      "panels": [
+        { "shot": "closeup", "speaker": "mama_rani", "line": "Meri biryani ki izzat ka sawaal hai, Sheru!", "sfx": "sizzle" },
+        { "shot": "wide", "speaker": "sheru", "line": "Izzat bhi, biryani bhi — dono aayenge.", "sfx": "whoosh" },
+        { "shot": "comic", "speaker": "narrator", "line": "DABBA BAND! TIME SHURU!", "sfx": "gong" }
+      ]
+    },
+    "cut_rao_reveal": {
+      "durationSeconds": 5,
+      "panels": [
+        { "shot": "closeup", "speaker": "chief_rao", "line": "Surprise. It was me all along.", "sfx": "dun_dun" },
+        { "shot": "comic", "speaker": "sheru", "line": "RAOJI?! Mera last dabba?!", "sfx": "record_scratch" },
+        { "shot": "wide", "speaker": "chief_rao", "line": "Come to the tea stall. I have a job... off the record.", "sfx": "mystery" }
+      ]
+    }
+  },
+  "testChecklist": [
+    "Mission appears with green '!' over Mama Rani after Spawn Mission Givers",
+    "Dialogue shows EN by default; toggle shows Hinglish brief",
+    "Accept → HUD objective 1 + waypoint arrow + 4:00 timer",
+    "Rickshaw (Chhota Auto) summoned ahead; entering advances objective",
+    "Customer 1 within 3.5 m reports 2 deliveries over ~2 s",
+    "Rival gang (2 grunts + 1 brawler) ambushes near Customer 2",
+    "8 stalls along route smash when rammed (SMASH! popup)",
+    "Customer 2 delivers 2 boxes",
+    "Customer 3 delivers last box → 'Surprise! Chief Rao' toast + mission complete",
+    "Rewards: +30 Lion Coins, Golden Rickshaw unlock toast, ft_bazaar discovered, level/XP toasts, 'Mama Rani: Friend!' relationship toast",
+    "rao_disguise_contact becomes Available (blue '?'/dialogue from Chief Rao)",
+    "Timer expiry → FAILED: Time up → Mission Log Retry restores checkpoint",
+    "Death during ambush → FAILED: player_down",
+    "Autosave (2 min) stores Active state; reload resumes at same objective"
+  ]
+}
