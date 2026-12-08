@@ -1,0 +1,17 @@
+{
+    "name": "Sheru.Audio",
+    "rootNamespace": "Sheru.Audio",
+    "references": [
+        "Sheru.Data",
+        "Sheru.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

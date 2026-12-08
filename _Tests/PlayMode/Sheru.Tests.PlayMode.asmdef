@@ -1,0 +1,23 @@
+{
+    "name": "Sheru.Tests.PlayMode",
+    "rootNamespace": "Sheru.Tests.PlayMode",
+    "references": [
+        "Sheru.Data",
+        "Sheru.Core",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

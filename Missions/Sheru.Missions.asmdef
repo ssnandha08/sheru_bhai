@@ -1,0 +1,22 @@
+{
+    "name": "Sheru.Missions",
+    "rootNamespace": "Sheru.Missions",
+    "references": [
+        "Sheru.Data",
+        "Sheru.Core",
+        "Sheru.World",
+        "Sheru.Combat",
+        "Sheru.Vehicles",
+        "Sheru.Empire",
+        "Sheru.Player"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

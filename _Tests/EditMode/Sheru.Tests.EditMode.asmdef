@@ -1,0 +1,27 @@
+{
+    "name": "Sheru.Tests.EditMode",
+    "rootNamespace": "Sheru.Tests.EditMode",
+    "references": [
+        "Sheru.Data",
+        "Sheru.Core",
+        "Sheru.Missions",
+        "Sheru.Wanted",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

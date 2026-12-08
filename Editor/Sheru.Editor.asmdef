@@ -1,0 +1,30 @@
+{
+    "name": "Sheru.Editor",
+    "rootNamespace": "Sheru.Editor",
+    "references": [
+        "Sheru.Data",
+        "Sheru.Core",
+        "Sheru.Player",
+        "Sheru.Combat",
+        "Sheru.Vehicles",
+        "Sheru.World",
+        "Sheru.Missions",
+        "Sheru.Wanted",
+        "Sheru.Empire",
+        "Sheru.Audio",
+        "Sheru.UI",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

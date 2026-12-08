@@ -1,0 +1,18 @@
+{
+    "name": "Sheru.Vehicles",
+    "rootNamespace": "Sheru.Vehicles",
+    "references": [
+        "Sheru.Data",
+        "Sheru.Core",
+        "Sheru.Audio"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

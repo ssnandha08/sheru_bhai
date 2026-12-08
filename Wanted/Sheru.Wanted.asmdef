@@ -1,0 +1,20 @@
+{
+    "name": "Sheru.Wanted",
+    "rootNamespace": "Sheru.Wanted",
+    "references": [
+        "Sheru.Data",
+        "Sheru.Core",
+        "Sheru.World",
+        "Sheru.Vehicles",
+        "Sheru.Combat"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

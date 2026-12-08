@@ -1,0 +1,16 @@
+{
+    "name": "Sheru.Core",
+    "rootNamespace": "Sheru.Core",
+    "references": [
+        "Sheru.Data"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
